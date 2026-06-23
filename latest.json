@@ -1,0 +1,19 @@
+{
+  "app": "Controle de Producao Industel",
+  "version": "2.4.0",
+  "tag": "v2.4.0",
+  "channel": "stable",
+  "installer": "ControleProducaoSetup-2.4.0.exe",
+  "sha256_file": "ControleProducaoSetup-2.4.0.sha256",
+  "sha256": "efa5e1143bb8eaff76b6ab1ce88a93f87cdde0c19979067eaa8771b3237b736e",
+  "required": false,
+  "min_supported_version": "2.0.0",
+  "release_notes": [
+    "Primeira versao instalavel oficial",
+    "Instalacao em Program Files",
+    "Banco e configuracoes em ProgramData",
+    "Dashboard Executivo",
+    "Modulo Fiscal",
+    "Relatorios Operacionais"
+  ]
+}
